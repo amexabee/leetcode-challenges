@@ -1,5 +1,5 @@
 def buildheap(n):
-    for i in range((n - 1) // 2, -1, -1):
+    for i in range(n // 2 - 1, -1, -1):
         reheap(i, n)
 
 
